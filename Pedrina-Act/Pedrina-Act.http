@@ -1,0 +1,6 @@
+@Pedrina_Act_HostAddress = http://localhost:5223
+
+GET {{Pedrina_Act_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
